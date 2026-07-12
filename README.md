@@ -1,29 +1,30 @@
-# Cyber Siege (React Native / Expo)
+Cyber Siege
 
-A 10-question cybersecurity trivia app that randomizes questions each session. Tracks score, gives immediate feedback, and shows a final result screen.
+A fast-paced trivia app designed to test and expand your knowledge of cybersecurity. Each playthrough generates a randomized set of 10 multiple-choice questions covering essential cybersecurity topics.
 
-## Run locally
-1. Install Node.js (LTS).
-2. Install Expo CLI:
-   ```bash
-   npm install -g expo
-   ```
-3. Install dependencies:
-   ```bash
-   npm install
-   ```
-4. Start the dev server:
-   ```bash
-   npm start
-   ```
-5. Scan the QR with Expo Go (iOS/Android) or press `w` for web.
+Features
 
-## Structure
-```
-cyber-siege/
-  App.js
-  package.json
-  app.json
-  .gitignore
-  assets/
-```
+
+Randomized 10-question rounds each playthrough
+Multiple-choice format covering core cybersecurity concepts
+[Add: scoring system, timer, difficulty levels, categories — whichever apply]
+
+
+Tech Stack
+
+
+JavaScript
+[Add framework/library if used — React, vanilla JS, etc.]
+[Add how questions are stored — hardcoded array, JSON file, API]
+
+
+Run Locally
+
+bashnpm install
+npm start
+
+[Adjust to match actual run command]
+
+Why I Built This
+
+Built to combine cybersecurity coursework with practical web development — reinforcing security concepts through an interactive format instead of static study material.
